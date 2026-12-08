@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etNume"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nume"
+        android:inputType="textPersonName" />
+
+    <EditText
+        android:id="@+id/etCentura"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Centura"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etVarsta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Varsta"
+        android:inputType="number" />
+
+    <Button
+        android:id="@+id/btnSalveaza"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Salveaza" />
+</LinearLayout>
